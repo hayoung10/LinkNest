@@ -71,7 +71,7 @@
               ref="emojiPopoverRef"
               class="absolute left-0 top-full mt-2 z-50"
             >
-              <EmojiPicker :native="true" @select="onEmojiSelected" />
+              <EmojiPicker set="native" @select="onEmojiSelected" />
 
               <button
                 v-if="form.emoji"
